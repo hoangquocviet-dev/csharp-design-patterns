@@ -45,7 +45,15 @@ A comprehensive collection of 50 practical, thread-safe, and production-ready **
 
 ---
 
+## 🛠️ Build & Test
+
+```bash
+dotnet build CSharpDesignPatterns.sln --configuration Release
+dotnet test CSharpDesignPatterns.sln --configuration Release
+```
+
 ## 🛠️ Tech Stack
-- **Language**: C# (.NET 8.0 / .NET 9.0)
+- **Language**: C# (.NET 10)
+- **Testing & CI**: xUnit + GitHub Actions (`.github/workflows/dotnet.yml`)
 - **Paradigm**: OOP, Clean Architecture, SOLID Principles
-- **Authors**: hoangquocviet-dev & senior-dev-core
+- **Author**: hoangquocviet-dev
