@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <RootNamespace>CSharpDesignPatterns</RootNamespace>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="01-Creational\**\*.cs" />
+    <Compile Include="02-Structural\**\*.cs" />
+    <Compile Include="03-Behavioral\**\*.cs" />
+    <Compile Include="04-Architectural\**\*.cs" />
+    <Compile Include="src\**\*.cs" />
+  </ItemGroup>
+</Project>

@@ -10,5 +10,12 @@ public class LegacyXmlService {
 
 public class XmlToJsonAdapter : IJsonDataProvider {
     private readonly LegacyXmlService _xmlService = new();
-    public string GetJson() => "{"id": 101}";
+    public string GetJson()
+    {
+        var xml = _xmlService.GetXml();
+        var start = xml.IndexOf("<id>", System.StringComparison.Ordinal);
+        var end = xml.IndexOf("</id>", System.StringComparison.Ordinal);
+        var id = (start >= 0 && end > start) ? xml.Substring(start + 4, end - start - 4) : "0";
+        return $"{{\"id\": {id}}}";
+    }
 }
